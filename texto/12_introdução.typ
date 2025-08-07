@@ -1,0 +1,1 @@
+A introdução deve obrigatoriamente apresentar a introdução ao problema central da dissertação/tese e seus objetivos, como uma descrição de como este problema será abordado na dissertação/tese. 
